@@ -4,7 +4,7 @@
 bool pressed = false;
 
 // put your setup code here, to run once:
-int buttonPin = D7;
+int buttonPin = D6;
 Adafruit_DRV2605 drv;
 
 BLEService buttonService("19B10000-E8F2-537E-4F6C-D104768A1214");
